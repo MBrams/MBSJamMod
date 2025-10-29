@@ -1,0 +1,17 @@
+// 1.21.8	2025-10-12T23:21:15.3778336	My Recipes
+ccaf86ac764082aea0ce17e635ce9e75a2df7e21 data/prisonworld/advancement/recipes/misc/heart.json
+bbd4c0f99403e3e569ada777d9c102285d5a4578 data/prisonworld/advancement/recipes/misc/theyeye.json
+00bb4756e0ee0e87e59b3a15fab8d2b4816f433c data/prisonworld/advancement/recipes/misc/theyheart.json
+3ef215a8dcef1039bb0ab98e33442133ea554158 data/prisonworld/advancement/recipes/tools/bazooka.json
+908e6d6eb024559bb854fba8905f49dcae2ede33 data/prisonworld/advancement/recipes/tools/rocket.json
+752b8d5cc07e9add456a22d5b4cea90f81a773f0 data/prisonworld/advancement/recipes/tools/theypistol.json
+cbacecc4ce4a59cdb18b51b76cb90382c379009e data/prisonworld/advancement/recipes/tools/they_glasses.json
+b77a7084401c17ceda78e8df6b2bfff6bf14c1a2 data/prisonworld/advancement/recipes/transportation/station_block.json
+5d2cd7a9eb9434a7c87960c5ac3757ed4edce50a data/prisonworld/recipe/bazooka.json
+cebfed0cff3afccbe2fe3963e4b08d32387926ca data/prisonworld/recipe/heart.json
+0b630679c25db926fc56d4e23316be16c3505f14 data/prisonworld/recipe/rocket.json
+712098efb87d5041156e58d4dc4cac9a4e9faa03 data/prisonworld/recipe/station_block.json
+3ddd4cba0ba2095be0d1f0afbf78a75a09928852 data/prisonworld/recipe/theyeye.json
+4165b607d7694efbb28a00bffd53fa7bc74bfd3a data/prisonworld/recipe/theyheart.json
+4a69339a5b210990e0e19d4cbbf68d4f42cba754 data/prisonworld/recipe/theypistol.json
+0ff05e96c5a5bbb2fa975be8d0888b5f9ff3b929 data/prisonworld/recipe/they_glasses.json

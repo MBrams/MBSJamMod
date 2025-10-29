@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "prisonworld:theyeye",
+    "minecraft:ancient_debris",
+    "minecraft:ancient_debris",
+    "minecraft:ancient_debris"
+  ],
+  "result": {
+    "count": 1,
+    "id": "prisonworld:theypistol"
+  }
+}

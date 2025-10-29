@@ -1,0 +1,20 @@
+{
+  "key.relocate.desc": "Hook World Barrier",
+  "key.up.desc": "Up",
+  "key.worldbarrier.category": "Wolrd Barrier",
+
+  "item.prisonworld.knife": "Knife",
+  "item.prisonworld.lorepaper": "Lore Paper",
+  "item.prisonworld.theyeye": "THEY Eye",
+  "item.prisonworld.theyheart": "THEY Heart",
+  "item.prisonworld.heart": "Heart",
+  "item.prisonworld.essence": "Essence",
+  "item.prisonworld.theypistol": "THEY Pistol",
+  "item.prisonworld.bazooka": "Bazooka",
+  "item.prisonworld.rocket": "Rocket",
+  "item.prisonworld.they_glasses": "THEY Glasses",
+
+  "block.prisonworld.station_block": "Station Block",
+
+  "itemGroup.barrier": "Barrier Mod Tab"
+}

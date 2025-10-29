@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "prisonworld:essence",
+    "minecraft:iron_ingot",
+    "prisonworld:essence"
+  ],
+  "result": {
+    "count": 1,
+    "id": "prisonworld:they_glasses"
+  }
+}

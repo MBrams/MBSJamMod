@@ -1,0 +1,20 @@
+{
+  "key.relocate.desc": "Притянуть Мировую Границу",
+  "key.up.desc": "Вверх",
+  "key.worldbarrier.category": "Мировая Граница",
+
+  "item.prisonworld.knife": "Нож",
+  "item.prisonworld.lorepaper": "История",
+  "item.prisonworld.theyeye": "ИХ Око",
+  "item.prisonworld.theyheart": "ИХ Сердце",
+  "item.prisonworld.heart": "Сердце",
+  "item.prisonworld.essence": "Эссенция",
+  "item.prisonworld.theypistol": "ИХ Пистолет",
+  "item.prisonworld.bazooka": "Базука",
+  "item.prisonworld.rocket": "Ракета",
+  "item.prisonworld.they_glasses": "ИХ Очки",
+
+  "block.prisonworld.station_block": "Блок Станции",
+
+  "itemGroup.barrier": "Группа Барьерного Мода"
+}

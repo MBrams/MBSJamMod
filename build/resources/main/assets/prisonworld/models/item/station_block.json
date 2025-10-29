@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "prisonworld:item/station_block_2d"
+  }
+}

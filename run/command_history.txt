@@ -1,0 +1,50 @@
+/effect clear @a
+/summon minecraft:zoglin
+/effect give Dev minecraft:regeneration infinite 1
+/effect clear @a
+/summon minecraft:phantom
+/summon minecraft:wither
+/summon prisonworld:rocket
+/tick freeze
+/summon prisonworld:rocket
+/tick unfreeze
+/summon prisonworld:rocket
+/tick freeze
+/kill
+/effect give Dev minecraft:slow_falling 12 129
+/effect give Dev minecraft:slow_falling 12 128
+/effect give Dev minecraft:slow_falling 12 127
+/effect clear Dev
+/effect give Dev minecraft:slow_falling 12 85
+/effect clear Dev
+/effect give Dev minecraft:slow_falling 12 210
+/effect give Dev minecraft:levitation 12 120
+/effect give Dev minecraft:levitation 12 129
+/effect clear Dev
+/effect give Dev minecraft:levitation 12 130
+/effect clear Dev
+/effect give Dev minecraft:levitation 12 250
+/effect clear Dev
+/effect give Dev minecraft:jump_boost 12 130
+/effect give @s minecraft:levitation 10 255
+/kill
+/kil
+/kill
+/tick rate
+/tick rate 20
+/tick query
+/killk
+/kill
+/kill Dev
+/kill
+/kil
+/kill
+/gamerule keepInventory true
+/kill
+/kil
+/kill
+/summon minecraft:iron_golem
+/seed
+/summon minecraft:iron_golem
+/summon minecraft:wither
+/kill

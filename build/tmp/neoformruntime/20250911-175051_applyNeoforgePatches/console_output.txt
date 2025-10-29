@@ -1,0 +1,29 @@
+--------------------------------------------------------------------------------
+
+Command-Line:
+ - E:\Programs\Java\JDK-21\bin\java.exe
+ - -jar
+ - C:\Users\Micha\.gradle\caches\modules-2\files-2.1\io.codechicken\DiffPatch\2.0.0.36\5b32f9baa0c0371c0dc80a3b88794960af0c6b44\DiffPatch-2.0.0.36-all.jar
+ - C:\Users\Micha\.gradle\caches\neoformruntime\intermediate_results\patch_5138e0ec8de2ab33807282eca332d71277266d45_output.zip
+ - C:\Users\Micha\.gradle\caches\modules-2\files-2.1\net.neoforged\neoforge\21.8.46\8160ad7c6a22f3eb62c74bcb937aa32c5867d5c8\neoforge-21.8.46-userdev.jar
+ - --prefix
+ - patches/
+ - --patch
+ - --archive
+ - ZIP
+ - --output
+ - ./output.zip
+ - --log-level
+ - WARN
+ - --mode
+ - OFFSET
+ - --archive-rejects
+ - ZIP
+ - --reject
+ - ./outputRejects.zip
+ - --base-path-prefix
+ - a/
+ - --modified-path-prefix
+ - b/
+--------------------------------------------------------------------------------
+
